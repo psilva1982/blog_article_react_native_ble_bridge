@@ -1,6 +1,6 @@
 # Bluetooth bridge with React Native and Expo
 
-Code for the article "Bluetooth pela internet: o rádio fica em casa", published in Portuguese on the blog Notas de Campo.
+Code for the article "Bluetooth pela internet: o rádio fica em casa", published in Portuguese on the blog psilva1982.dev.
 
 A phone near a heart rate sensor reads it over Bluetooth and forwards the readings to a server. Another phone, anywhere, shows them and sends a command back.
 
