@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "ble-bridge",
+    "slug": "ble-bridge",
+    "ios": { "bundleIdentifier": "com.example.blebridge" },
+    "android": { "package": "com.example.blebridge" },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "neverForLocation": true,
+          "bluetoothAlwaysPermission": "Usado para conversar com o sensor cardíaco."
+        }
+      ]
+    ]
+  }
+}
